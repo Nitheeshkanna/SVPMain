@@ -1,0 +1,108 @@
+.client {
+  min-height: 80vh;
+  width: 100%;
+  background-image: url("../images/11.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 20px;
+  box-sizing: border-box;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.client h1 {
+  font-family: 'Black Ops One', sans-serif;
+  font-weight: normal;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-align: center;
+  margin-bottom: 60px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  color: #a92703;
+  animation: fadeInDown 1s ease forwards;
+}
+
+.client_img_wrapper {
+  width: 100%;
+  max-width: 1200px;
+  overflow: hidden;
+}
+
+.client_img {
+  display: flex;
+  gap: 40px;
+  width: max-content; 
+  padding: 20px;
+  animation: scrollLeft 20s linear infinite;
+}
+
+.client_img1, .client_img2, .client_img3, .client_img4, .client_img5 {
+  height: 70px;
+  width: 250px;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.client_img1 { background-image: url("../images/c1.jpg"); }
+.client_img2 { background-image: url("../images/c2.png"); }
+.client_img3 { background-image: url("../images/c3.png"); }
+.client_img4 { background-image: url("../images/c4.jpg"); }
+.client_img5 { background-image: url("../images/c5.png"); }
+
+.client_img1:hover,
+.client_img2:hover,
+.client_img3:hover,
+.client_img4:hover,
+.client_img5:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 30px rgba(169, 39, 3, 0.7);
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 900px) {
+   .client{
+    min-height: auto;
+  }
+  .client_img {
+    gap: 30px;
+  }
+  .client_img1, .client_img2, .client_img3, .client_img4, .client_img5 {
+    width: 180px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .client{
+    min-height: auto;
+  }
+  .client_img {
+    gap: 20px;
+  }
+  .client_img1, .client_img2, .client_img3, .client_img4, .client_img5 {
+    width: 140px;
+    height: 40px;
+  }
+}

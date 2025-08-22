@@ -1,0 +1,122 @@
+.infra {
+  min-height: 100vh; /* safer than height: 100vh on mobile */
+  width: 100%;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255,255,255,0.7)),
+                    url("../images/6.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  animation: fadeInBg 1.5s ease;
+  box-sizing: border-box;
+}
+
+.infra_header h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  color: #111;
+  margin-bottom: 10px;
+  animation: fadeInDown 1s ease;
+}
+
+.infra_header h2 {
+  font-family: 'Black Ops One', sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: normal;
+  color: #a92703;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+  animation: fadeInUp 1s ease;
+}
+
+.infra_content {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+  gap: 40px;
+}
+
+.infra_card {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+  padding: 10px;
+  width: 520px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: fadeInScale 1.2s ease;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.infra_card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0px 12px 25px rgba(0,0,0,0.4);
+}
+
+.infra_img1 {
+  height: 300px;
+  width: 100%;
+  border-radius: 12px;
+  background-image: url("../images/p1.jpg");
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.6s ease;
+}
+
+.infra_card:hover .infra_img1 {
+  transform: scale(1.05);
+}
+
+.infra_card h3 {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: #222;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInScale {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeInBg {
+  from { filter: brightness(0.6); }
+  to { filter: brightness(1); }
+}
+
+/* Responsive Fix */
+@media (max-width: 912px) {
+  .infra {
+    min-height: auto;   /* let content decide height */
+    padding: 40px 15px;
+  }
+
+  .infra_content {
+    margin-top: 40px;
+    gap: 20px;
+  }
+
+  .infra_card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .infra_img1 {
+    height: 200px;
+  }
+}

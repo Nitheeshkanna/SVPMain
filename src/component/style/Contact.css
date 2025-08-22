@@ -1,0 +1,92 @@
+.forms {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 20px;
+  background: #f9f9f9;
+}
+
+.contactform {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-radius: 16px;
+  padding: 30px 35px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.inputs {
+  width: 100%;
+}
+
+.inputs input,
+.inputs textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 1rem;
+  color: #333;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background: #fff;
+  resize: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.inputs input:focus,
+.inputs textarea:focus {
+  outline: none;
+  border-color: #a92703;
+  box-shadow: 0 0 8px rgba(169, 39, 3, 0.5);
+}
+
+.inputs textarea {
+  min-height: 120px;
+  line-height: 1.5;
+}
+
+.but {
+  padding: 14px;
+  font-size: 1.1rem;
+  background-color: #a92703;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: 'Black Ops One', cursive, sans-serif;
+  font-weight: normal;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 5px 10px rgba(169, 39, 3, 0.6);
+}
+
+.but:hover {
+  background-color: #d13f0e;
+  box-shadow: 0 8px 25px rgba(209, 63, 14, 0.7);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .contactform {
+    padding: 25px 20px;
+  }
+  .but {
+    font-size: 1rem;
+    padding: 12px;
+  }
+}

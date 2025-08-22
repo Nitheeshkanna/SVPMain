@@ -1,0 +1,183 @@
+.product {
+  min-height: 100vh;
+  width: 100%;
+  background-image: url("../images/3.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 50px 20px;
+}
+
+.product_title {
+  padding: 100px 30px 30px 50px;
+  font-family: 'Black Ops One', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: normal;
+  color: #a92703;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.product_content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: 20px;
+}
+
+.service_card,
+.flip_card {
+  width: 260px;
+  height: 320px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  padding: 25px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: fadeInUp 1s ease;
+  cursor: pointer;
+  box-shadow: 0 0 10px 2px black;
+  border: 2px solid black;
+  text-align: center;
+  position: relative;
+}
+
+.service_card:hover,
+.flip_card:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.service_icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  transform: scale(1);
+  transition: transform 0.4s ease;
+}
+
+.service_card:hover .service_icon,
+.flip_card:hover .service_icon {
+  transform: scale(1.2) rotate(10deg);
+}
+
+.service_card h3,
+.flip_card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: red;
+}
+
+.flip_card {
+  background: transparent;
+  perspective: 1000px;
+}
+
+.flip_card_inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+.flip_card:hover .flip_card_inner {
+  transform: rotateY(180deg);
+}
+
+.flip_card_front,
+.flip_card_back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.flip_card_front {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  color: white;
+  flex-direction: column;
+}
+
+.flip_card_back {
+  background: rgba(255, 255, 255, 0.95);
+  color: #222;
+  transform: rotateY(180deg);
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.flip_card_back p {
+  margin: 0;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ----- Responsive for Tablet: 2x2 grid (max-width: 1024px) ----- */
+@media (max-width: 1024px) {
+  .product_content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    justify-items: center;
+    overflow-x: unset;
+    padding: 20px 0px;
+  }
+  .service_card,
+  .flip_card {
+    width: 95%;
+    height: 280px;
+  }
+}
+
+/* ----- Responsive for Mobile: 1 column (max-width: 600px) ----- */
+@media (max-width: 600px) {
+  .product_title {
+    font-size: 2.2rem;
+    padding: 60px 0 10px 10px;
+  }
+  .product_content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 8px 0;
+    overflow-x: unset;
+  }
+  .service_card,
+  .flip_card {
+    width: 98vw;
+    max-width: 365px;
+    min-width: 220px;
+    height: 220px;
+    padding: 12px;
+  }
+  .service_icon {
+    font-size: 2.3rem;
+    margin-bottom: 14px;
+  }
+}
