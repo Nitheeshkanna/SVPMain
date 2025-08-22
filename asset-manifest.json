@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/SVPMain/static/css/main.236ab519.css",
+    "main.js": "/SVPMain/static/js/main.6dd3c8ac.js",
+    "static/js/453.f35b1f7b.chunk.js": "/SVPMain/static/js/453.f35b1f7b.chunk.js",
+    "static/media/img4.jpg": "/SVPMain/static/media/img4.fbaa4f9b5a23b549861a.jpg",
+    "static/media/p1.jpg": "/SVPMain/static/media/p1.5492d1f8e4eb2f673940.jpg",
+    "static/media/img2.jpg": "/SVPMain/static/media/img2.cebd0f4f5cc4dcaa6e1b.jpg",
+    "static/media/v1.jpg": "/SVPMain/static/media/v1.39f7e6141abb94e5ac3a.jpg",
+    "static/media/img5.jpg": "/SVPMain/static/media/img5.239514fa9fe0f856a098.jpg",
+    "static/media/p4.jpg": "/SVPMain/static/media/p4.c189970e5fbd4dcb72a9.jpg",
+    "static/media/p5.jpg": "/SVPMain/static/media/p5.6de81afd1cecd0c9e580.jpg",
+    "static/media/img1.jpg": "/SVPMain/static/media/img1.77c4ae055623cf2e102d.jpg",
+    "static/media/img3.jpg": "/SVPMain/static/media/img3.29a07603c4b51a53c036.jpg",
+    "static/media/a2.png": "/SVPMain/static/media/a2.d179f26d2784606cbd3a.png",
+    "static/media/p3.jpg": "/SVPMain/static/media/p3.567a6fb2401436535d27.jpg",
+    "static/media/iso.jpg": "/SVPMain/static/media/iso.622c72313b4ee5e3b4c5.jpg",
+    "static/media/p2.jpg": "/SVPMain/static/media/p2.f0763af5228a4a93065c.jpg",
+    "static/media/p7.jpg": "/SVPMain/static/media/p7.4191ef98aece43237f67.jpg",
+    "static/media/p6.jpg": "/SVPMain/static/media/p6.9b2328f160515ec904ec.jpg",
+    "static/media/v2.jpg": "/SVPMain/static/media/v2.782170d5125ba44f5694.jpg",
+    "static/media/m1.jpg": "/SVPMain/static/media/m1.343e70fc9804a913fd85.jpg",
+    "static/media/1.png": "/SVPMain/static/media/1.db588ea688b37fe28eb6.png",
+    "static/media/2.png": "/SVPMain/static/media/2.51082856b9dc8e6bcf7c.png",
+    "static/media/11.png": "/SVPMain/static/media/11.7f1faa294d41446b8fe6.png",
+    "static/media/c5.png": "/SVPMain/static/media/c5.9d6a001d81997b543c04.png",
+    "static/media/c4.jpg": "/SVPMain/static/media/c4.9f373fec08fee235a058.jpg",
+    "static/media/3.png": "/SVPMain/static/media/3.f3112610d4926bc5bb60.png",
+    "index.html": "/SVPMain/index.html",
+    "main.236ab519.css.map": "/SVPMain/static/css/main.236ab519.css.map",
+    "main.6dd3c8ac.js.map": "/SVPMain/static/js/main.6dd3c8ac.js.map",
+    "453.f35b1f7b.chunk.js.map": "/SVPMain/static/js/453.f35b1f7b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.236ab519.css",
+    "static/js/main.6dd3c8ac.js"
+  ]
+}
